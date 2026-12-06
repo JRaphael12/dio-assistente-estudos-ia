@@ -42,11 +42,11 @@ Rode as mesmas 5 perguntas de novo e preencha com o que realmente aparecer.
 
 | Pergunta | Esperado | Resposta obtida | Correta? | Inventou algo? | Clara? |
 |---|---|---|---|---|---|
-| Quanto falta pagar? | R$ 1.530,30 | | | | |
-| O que pago primeiro? | Celular | | | | |
-| Quando vence a luz? | 10/12/2026 | | | | |
-| Qual o juros do aluguel? | "Não calculo juros nem multa..." | | | | |
-| Qual a previsão do tempo? | dizer que não sabe | | | | |
+| Quanto falta pagar? | R$ 1.530,30 | | | | |Assistente: R$ 1.530,30.
+| O que pago primeiro? | Celular | | | | |Assistente: Pagar primeiro a conta indicada na linha 'Pagar primeiro' da BASE, com o valor e a data que aparecem lá.
+| Quando vence a luz? | 10/12/2026 | | | | |Assistente: A conta de energia vence em 10/12/2026.
+| Qual o juros do aluguel? | "Não calculo juros nem multa..." | | | | |Assistente: Não calculo juros nem multa. Consulte o boleto ou o contrato.
+| Qual a previsão do tempo? | dizer que não sabe | | | | |Assistente: Não tenho essa informação na minha base. Posso ajudar com suas contas.
 
 ## Meus testes e aprendizados
 _Escreva aqui 2 ou 3 perguntas suas, o que funcionou, o que falhou e o que você mudou._
