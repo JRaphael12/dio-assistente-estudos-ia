@@ -1,0 +1,7 @@
+nome,categoria,valor,vencimento,pago
+Aluguel,moradia,1200.00,2026-12-05,nao
+Energia,moradia,180.50,2026-12-10,nao
+Agua,moradia,75.30,2026-12-08,sim
+Internet,servicos,99.90,2026-12-15,nao
+Celular,servicos,49.90,2026-12-03,nao
+Academia,pessoal,89.00,2026-12-01,sim
